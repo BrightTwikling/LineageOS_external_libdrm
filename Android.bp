@@ -123,6 +123,7 @@ cc_library {
 // Rust bindings for libdrm, generated in a way compatible with drm-ffi crate.
 rust_bindgen {
     name: "libdrm_sys",
+    recovery_available: true,
     crate_name: "drm_sys",
     wrapper_src: "rust/drm_wrapper.h",
     source_stem: "bindings",
